@@ -28,6 +28,6 @@ require (
 	github.com/jinzhu/now v1.1.2 // indirect
 	github.com/kr/fs v0.1.0 // indirect
 	golang.org/x/sys v0.45.0 // indirect
-	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/alexcesaro/quotedprintable.v3 v3.0.0-20150716171945-2caba252f4dc // indirect
 )
