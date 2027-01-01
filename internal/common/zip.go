@@ -58,6 +58,7 @@ func UnzipFile(zipFile, targetFolder string) error {
 	if err != nil {
 		return err
 	}
+	defer r.Close()
 
 	for _, f := range r.File {
 		fh, err := f.Open() // NOTE: mit Open kann man nur lesen
